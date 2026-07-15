@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Feedback Form</title>
+</head>
+<body>
+
+    <h1>Website Feedback Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="Enter your full name"
+                minlength="2"
+                maxlength="50"
+                required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                required>
+            <br><br>
+
+            <label for="password">Password:</label><br>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                minlength="8"
+                required>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Feedback Details</legend>
+
+            <label for="category">Feedback Category:</label><br>
+            <select id="category" name="category" required>
+                <option value="website" selected>Website Design</option>
+                <option value="service">Customer Service</option>
+                <option value="product">Product Quality</option>
+                <option value="other">Other</option>
+            </select>
+
+            <br><br>
+
+            <p>Preferred Contact Method:</p>
+
+            <input type="radio" id="emailContact" name="contact" value="email" checked>
+            <label for="emailContact">Email</label><br>
+
+            <input type="radio" id="phoneContact" name="contact" value="phone">
+            <label for="phoneContact">Phone</label><br>
+
+            <input type="radio" id="noContact" name="contact" value="none">
+            <label for="noContact">No Contact Needed</label>
+
+            <br><br>
+
+            <p>Additional Features of Interest:</p>
+
+            <input type="checkbox" id="news" name="features" value="newsletter" checked>
+            <label for="news">Newsletter</label><br>
+
+            <input type="checkbox" id="updates" name="features" value="updates">
+            <label for="updates">Product Updates</label><br>
+
+            <input type="checkbox" id="offers" name="features" value="offers">
+            <label for="offers">Special Offers</label>
+
+            <br><br>
+
+            <label for="comments">Comments:</label><br>
+            <textarea
+                id="comments"
+                name="comments"
+                rows="5"
+                cols="40"
+                placeholder="Share your feedback here..."
+                maxlength="500"
+                required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit Feedback">
+
+    </form>
+
+</body>
+</html>
